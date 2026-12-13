@@ -3,7 +3,8 @@
 
 #include <iostream>
 #include <string>
-#include "ICharacter.hpp"
+
+class ICharacter;
 
 class AMateria {
 
@@ -13,7 +14,7 @@ class AMateria {
     public :
         AMateria(std::string const & type);
         AMateria();
-        ~AMateria();
+        virtual ~AMateria();
         AMateria(const AMateria &other);
         AMateria &operator=(const AMateria &other);
         std::string const & getType() const;
